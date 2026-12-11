@@ -1735,3 +1735,80 @@ Your homepage uses different section names, so add:
     }
 
 }
+/* PRICE PAGE - INDIVIDUAL VS PRIVATE */
+
+.price-category {
+    margin: 70px 0;
+}
+
+.price-category > h2 {
+    text-align: center;
+    color: #17879B;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.private-price-section {
+    background-color: #f0f8f9;
+    padding: 50px 30px;
+    border-radius: 16px;
+}
+
+.pricing-card {
+    display: flex;
+    flex-direction: column;
+    border-top: 6px solid #17879B;
+}
+
+.pricing-card .course-button {
+    margin-top: auto;
+    align-self: center;
+}
+
+.private-price-card {
+    background-color: #ffffff;
+}
+
+.pricing-card .option-label {
+    align-self: center;
+}
+/* KEEP PRICE CARDS EVEN */
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.pricing-card {
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 430px;
+    box-sizing: border-box;
+}
+
+.pricing-description {
+    min-height: 60px;
+}
+
+.pricing-card .course-button {
+    margin-top: auto;
+    align-self: center;
+}
+
+@media (max-width: 800px) {
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-card {
+        min-height: auto;
+    }
+
+    .pricing-description {
+        min-height: auto;
+    }
+}
