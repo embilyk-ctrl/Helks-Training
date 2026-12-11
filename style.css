@@ -1,0 +1,1737 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+header {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo-container img {
+    height: 110px;
+    width: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #17879B;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(23,135,155,0.9),
+        rgba(23,135,155,0.9)
+    );
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h2 {
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+button {
+    background-color: white;
+    color: #17879B;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.courses {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.course-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.course-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px;
+    width: 280px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.course-card h3 {
+    color: #333333;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.why-us {
+    background-color: #f8f9fa;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.why-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.why-card {
+    width: 300px;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.why-card h3 {
+    color: #17879B;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.logo-container img {
+    height: 80px;
+    width: auto;
+}
+
+nav a {
+    color: #555555;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #17879B;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #f4f4f4;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+bbutton {
+    background-color: #0B5ED7;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.courses {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.courses h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.course-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.course-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px;
+    width: 280px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.course-card h3 {
+    color: #333333;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+
+.course-card p {
+    line-height: 1.6;
+}
+
+.course-card .course-button {
+    margin-top: auto;
+    align-self: center;
+}
+.why-us {
+    background-color: #f8f9fa;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.why-us h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.why-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.why-card {
+    background-color: white;
+    width: 300px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.why-card h3 {
+    color: #333333;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+
+.why-card p {
+    line-height: 1.6;
+}
+.courses-intro,
+.why-intro {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+    color: #666;
+}
+
+.cta {
+    background-color: #17879B;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cta h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+.course-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #17879B;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.course-button:hover {
+    background-color: #126d7d;
+}
+.course-summary {
+    background-color: #f8f9fa;
+    border-left: 5px solid #17879B;
+    padding: 20px;
+    margin: 30px 0;
+    border-radius: 6px;
+}
+
+.course-summary p {
+    margin: 10px 0;
+}
+.training-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    margin: 30px 0 50px;
+}
+
+.training-options .price-box {
+    flex: 1;
+    min-width: 280px;
+    max-width: 420px;
+    margin: 0;
+}
+
+.training-options .price-box p {
+    line-height: 1.6;
+}
+
+.price {
+    color: #17879B;
+    font-size: 40px;
+    font-weight: bold;
+    margin: 20px 0 5px;
+}
+.course-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 25px;
+    color: #333333;
+}
+
+.course-page h2 {
+    color: #17879B;
+    font-size: 30px;
+    margin-top: 45px;
+    margin-bottom: 15px;
+}
+
+.course-page h2:first-child {
+    margin-top: 0;
+}
+
+.course-page p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.course-page ul {
+    background-color: #f8f9fa;
+    border-left: 5px solid #17879B;
+    padding: 25px 25px 25px 50px;
+    border-radius: 6px;
+    line-height: 1.8;
+}
+
+.course-summary {
+    background-color: #edf7f8;
+    border-left: 5px solid #17879B;
+    padding: 20px 25px;
+    margin: 30px 0;
+    border-radius: 6px;
+}
+
+.course-summary p {
+    margin: 8px 0;
+}
+
+.training-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    margin: 30px 0 50px;
+}
+
+.price-box {
+    flex: 1;
+    min-width: 280px;
+    max-width: 420px;
+    margin: 0;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.price-box h3 {
+    color: #17879B;
+    font-size: 24px;
+}
+
+.price-box .price {
+    color: #17879B;
+    font-size: 40px;
+    font-weight: bold;
+    margin: 20px 0 5px;
+}
+
+.course-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    background-color: #17879B;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.course-button:hover {
+    background-color: #126d7d;
+}
+.course-hero {
+    background-color: #17879B;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.course-hero h1 {
+    font-size: 46px;
+    margin: 0 0 15px;
+}
+
+.course-hero p {
+    max-width: 750px;
+    margin: 0 auto;
+    font-size: 19px;
+    line-height: 1.6;
+    color: white;
+}
+.about-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+.about-section {
+    max-width: 850px;
+    margin: 0 auto 60px;
+}
+
+.about-section h2,
+.about-highlight h2,
+.about-values h2 {
+    color: #17879B;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-section p,
+.about-highlight p {
+    color: #444444;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.about-highlight {
+    background-color: #edf7f8;
+    border-left: 5px solid #17879B;
+    border-radius: 8px;
+    padding: 35px;
+    max-width: 850px;
+    margin: 0 auto 60px;
+}
+
+.about-values {
+    margin: 60px 0;
+    text-align: center;
+}
+
+.about-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.about-card {
+    background-color: white;
+    width: 200px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-card h3 {
+    color: #17879B;
+    font-size: 22px;
+}
+
+.about-card p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+.about-cta {
+    background-color: #17879B;
+    color: white;
+    text-align: center;
+    padding: 50px 30px;
+    border-radius: 12px;
+    margin-top: 60px;
+}
+
+.about-cta h2 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.about-cta p {
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.secondary-button {
+    display: inline-block;
+    margin: 15px 5px 0;
+    padding: 12px 22px;
+    background-color: white;
+    color: #17879B;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.google-reviews-link {
+    text-align: center;
+    margin: 20px 0 60px;
+}
+.stars {
+    color: #f5b301;
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+.prices-page {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+.prices-intro {
+    max-width: 800px;
+    margin: 0 auto 70px;
+    text-align: center;
+}
+
+.prices-intro h2 {
+    color: #17879B;
+    font-size: 32px;
+}
+
+.prices-intro p {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.price-category {
+    margin-bottom: 80px;
+}
+
+.price-category > h2 {
+    text-align: center;
+    color: #17879B;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.pricing-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+}
+
+.pricing-card {
+    background-color: white;
+    width: 380px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.pricing-card h3 {
+    color: #17879B;
+    font-size: 25px;
+    margin-top: 0;
+}
+
+.pricing-description {
+    color: #555555;
+    line-height: 1.6;
+    min-height: 55px;
+}
+
+.pricing-price {
+    color: #17879B;
+    font-size: 44px;
+    font-weight: bold;
+    margin: 25px 0 5px;
+}
+
+.pricing-includes {
+    font-weight: bold;
+}
+
+.pricing-card p {
+    line-height: 1.6;
+}
+
+.prices-cta {
+    background-color: #17879B;
+    color: white;
+    text-align: center;
+    padding: 55px 30px;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+
+.prices-cta h2 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.prices-cta p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    font-size: 17px;
+    line-height: 1.7;
+}.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    margin: 40px 0 50px;
+    align-items: start;
+}
+
+.testimonial-card {
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 14px;
+    border-top: 5px solid #17879B;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.testimonial-card .stars {
+    color: #f5b301;
+    font-size: 22px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.testimonial-card blockquote {
+    margin: 0 0 25px;
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+.testimonial-name {
+    color: #17879B;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0 0 5px;
+}
+
+.testimonial-source {
+    color: #777777;
+    font-size: 14px;
+    margin: 0;
+}
+
+.google-reviews-link {
+    text-align: center;
+    margin: 20px 0 60px;
+}
+
+@media (max-width: 900px) {
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Keep page content away from screen edges */
+.course-content,
+.about-content,
+.testimonials-content,
+.prices-page {
+    width: 90%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+ 
+/* Comfortable spacing on smaller screens */
+@media (max-width: 768px) {
+    .course-content,
+    .about-content,
+    .testimonials-content,
+    .prices-page {
+        width: 100%;
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+}
+Save with ⌘ + S and refresh Safari.
+Also improve the homepage
+
+Your homepage uses different section names, so add:
+
+
+.courses,
+.why-us {
+    padding-left: 30px;
+    padding-right: 30px;
+}
+ .contact-page {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 30px;
+    box-sizing: border-box;
+}
+
+.contact-intro {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.contact-intro h2 {
+    color: #17879B;
+    font-size: 32px;
+}
+
+.contact-intro p {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.contact-details h2,
+.contact-form-section h2 {
+    color: #17879B;
+    margin-top: 0;
+}
+
+.contact-detail-card {
+    background-color: #f5f9fa;
+    border-left: 5px solid #17879B;
+    border-radius: 8px;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+}
+
+.contact-detail-card h3 {
+    color: #17879B;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.contact-detail-card p {
+    color: #555555;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.contact-form-section {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-weight: bold;
+    color: #333333;
+    margin-top: 18px;
+    margin-bottom: 7px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #17879B;
+    border-color: #17879B;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: #17879B;
+    color: white;
+    margin-top: 25px;
+    border-radius: 6px;
+}
+
+.contact-form button:hover {
+    background-color: #126d7d;
+}
+
+.form-note {
+    color: #777777;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+@media (max-width: 800px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-page {
+        width: 100%;
+        padding: 40px 25px;
+    }
+
+    .contact-form-section {
+        padding: 25px;
+    }
+}
+.contact-detail-card a {
+    color: #17879B;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-detail-card a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background-color: #263238;
+    color: white;
+    margin-top: 80px;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 55px 30px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 50px;
+}
+
+.footer-section h3 {
+    color: white;
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+
+.footer-section p {
+    color: #e0e0e0;
+    line-height: 1.7;
+}
+
+.footer-section a {
+    display: block;
+    color: #e0e0e0;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer-section a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.footer-section p a {
+    display: inline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #455a64;
+    text-align: center;
+    padding: 25px 30px;
+}
+
+.footer-bottom p {
+    color: #cccccc;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.footer-legal {
+    margin-bottom: 15px;
+}
+
+.footer-legal a {
+    color: #dddddd;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.footer-legal a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+@media (max-width: 800px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 40px 25px;
+    }
+
+    .footer-legal a {
+        display: block;
+        margin: 10px 0;
+    }
+}
+/* LEGAL PAGES */
+
+.legal-page {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 30px;
+    box-sizing: border-box;
+}
+
+.legal-page section {
+    margin-bottom: 45px;
+}
+
+.legal-page h2 {
+    color: #17879B;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.legal-page p,
+.legal-page li {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.legal-page ul {
+    background-color: #f5f9fa;
+    border-left: 5px solid #17879B;
+    border-radius: 8px;
+    padding: 20px 25px 20px 45px;
+}
+
+.legal-page a {
+    color: #17879B;
+}
+
+@media (max-width: 768px) {
+    .legal-page {
+        width: 100%;
+        padding: 40px 25px;
+    }
+}
+/* CLEAN COURSE PAGE STYLES */
+
+.course-content {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 30px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.course-content section {
+    margin-bottom: 50px;
+}
+
+.course-content h2 {
+    color: #17879B;
+    font-size: 30px;
+    line-height: 1.2;
+    margin: 45px 0 18px;
+}
+
+.course-content section:first-child h2 {
+    margin-top: 0;
+}
+
+.course-content h3 {
+    color: #17879B;
+    font-size: 23px;
+    line-height: 1.3;
+    margin: 30px 0 12px;
+}
+
+.course-content p {
+    color: #444444;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0 0 18px;
+}
+
+.course-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px 30px;
+    background-color: #edf7f8;
+    border-left: 5px solid #17879B;
+    border-radius: 10px;
+    padding: 28px 30px;
+    margin: 35px 0 55px;
+}
+
+.course-summary p {
+    margin: 0;
+}
+
+.course-content ul {
+    background-color: #f5f9fa;
+    border-left: 5px solid #17879B;
+    border-radius: 10px;
+    padding: 28px 35px 28px 55px;
+    margin: 25px 0 40px;
+}
+
+.course-content li {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+
+/* COURSE PRICING AND BOOKING */
+
+.booking-options {
+    margin: 70px 0 20px;
+    padding: 50px 35px;
+    background-color: #f0f8f9;
+    border-radius: 14px;
+}
+
+.booking-options > h2 {
+    margin-top: 0;
+    text-align: center;
+    color: #17879B;
+    font-size: 32px;
+}
+
+.booking-options-intro {
+    max-width: 750px;
+    margin: 0 auto 40px !important;
+    text-align: center;
+}
+
+.booking-subheading {
+    text-align: center;
+    color: #333333 !important;
+    font-size: 24px !important;
+    margin: 50px 0 25px !important;
+}
+
+.booking-options-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.booking-option-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #ffffff;
+    padding: 32px;
+    border-top: 6px solid #17879B;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+.booking-option-card h3 {
+    margin-top: 10px;
+}
+
+.booking-option-card .course-button {
+    margin-top: auto;
+}
+
+.option-label {
+    color: #17879B;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.individual-price {
+    color: #17879B !important;
+    font-size: 32px !important;
+    line-height: 1.2 !important;
+    font-weight: bold;
+    margin: 20px 0 !important;
+}
+
+.private-option {
+    background-color: #ffffff;
+}
+
+
+/* MOBILE COURSE PAGES */
+
+@media (max-width: 800px) {
+    .course-content {
+        width: 100%;
+        padding: 40px 22px;
+    }
+
+    .course-summary {
+        grid-template-columns: 1fr;
+        padding: 24px;
+    }
+
+    .booking-options {
+        padding: 35px 20px;
+    }
+
+    .booking-options-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .course-content h2 {
+        font-size: 26px;
+    }
+}
+/* FINAL LOGO SIZE */
+
+.logo-container img {
+    height: 110px;
+    width: auto;
+    max-height: none;
+}
+/* ========================================
+   LEGAL PAGES
+   Privacy Policy + Terms & Conditions
+   ======================================== */
+
+.legal-page {
+    width: 90%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 65px 35px 80px;
+    box-sizing: border-box;
+}
+
+
+/* Individual sections */
+
+.legal-page section {
+    margin-bottom: 45px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.legal-page section:last-child {
+    border-bottom: none;
+}
+
+
+/* Main section headings */
+
+.legal-page h2 {
+    color: #17879B;
+    font-size: 27px;
+    line-height: 1.3;
+    margin: 0 0 18px;
+}
+
+
+/* Smaller headings if we use them later */
+
+.legal-page h3 {
+    color: #333333;
+    font-size: 21px;
+    margin: 25px 0 12px;
+}
+
+
+/* Main legal text */
+
+.legal-page p {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 0 16px;
+}
+
+
+/* Lists */
+
+.legal-page ul,
+.legal-page ol {
+    background-color: #f5f9fa;
+    border-left: 5px solid #17879B;
+    border-radius: 8px;
+    padding: 22px 30px 22px 50px;
+    margin: 22px 0;
+}
+
+.legal-page li {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.legal-page li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Links */
+
+.legal-page a {
+    color: #17879B;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.legal-page a:hover {
+    text-decoration: underline;
+}
+
+
+/* Highlight important information */
+
+.legal-page strong {
+    color: #333333;
+}
+
+
+/* Make long sections easier to distinguish */
+
+.legal-page section:nth-child(even) {
+    background-color: #fafcfc;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+
+/* Keep spacing consistent after adding backgrounds */
+
+.legal-page section:nth-child(even) h2 {
+    margin-top: 0;
+}
+
+
+/* ========================================
+   MOBILE LEGAL PAGES
+   ======================================== */
+
+@media (max-width: 768px) {
+
+    .legal-page {
+        width: 100%;
+        padding: 40px 22px 60px;
+    }
+
+    .legal-page section {
+        margin-bottom: 35px;
+        padding-bottom: 25px;
+    }
+
+    .legal-page section:nth-child(even) {
+        padding: 22px;
+    }
+
+    .legal-page h2 {
+        font-size: 23px;
+    }
+
+    .legal-page h3 {
+        font-size: 19px;
+    }
+
+    .legal-page p,
+    .legal-page li {
+        font-size: 15px;
+    }
+
+    .legal-page ul,
+    .legal-page ol {
+        padding: 20px 20px 20px 42px;
+    }
+}
+/* ========================================
+   BOOKING PAGE
+   ======================================== */
+
+.booking-page {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 60px 30px 80px;
+    box-sizing: border-box;
+}
+
+
+/* INTRO */
+
+.booking-intro {
+    max-width: 800px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.booking-intro h2 {
+    color: #17879B;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.booking-intro p {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* INDIVIDUAL VS PRIVATE */
+
+.booking-choice-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.booking-choice-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    padding: 38px;
+    border-radius: 14px;
+    border-top: 6px solid #17879B;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+.booking-choice-card h2 {
+    color: #333333;
+    font-size: 27px;
+    margin-top: 10px;
+}
+
+.booking-choice-card > p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.featured-booking {
+    background-color: #f5f9fa;
+}
+
+.booking-label {
+    color: #17879B;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+/* FEATURE LIST */
+
+.booking-features {
+    margin: 25px 0;
+    padding: 20px 0;
+    border-top: 1px solid #dddddd;
+    border-bottom: 1px solid #dddddd;
+}
+
+.booking-features p {
+    color: #444444;
+    line-height: 1.5;
+    margin: 9px 0;
+}
+
+.booking-choice-card .course-button {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+
+/* PUBLIC COURSE SECTION */
+
+.public-course-section {
+    padding: 20px 0 70px;
+    text-align: center;
+}
+
+.public-course-section > h2 {
+    color: #17879B;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.public-course-section > p {
+    max-width: 760px;
+    margin: 0 auto 15px;
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* BOOKWHEN EMBED */
+
+.bookwhen-calendar {
+    width: 100%;
+    max-width: 1050px;
+    margin: 40px auto 25px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.bookwhen-calendar iframe {
+    display: block;
+    width: 100%;
+    min-height: 1000px;
+    border: none;
+}
+
+
+/* DIRECT BOOKWHEN FALLBACK */
+
+.bookwhen-direct-link {
+    margin: 25px auto 50px;
+    text-align: center;
+}
+
+.bookwhen-direct-link p {
+    color: #666666;
+    font-size: 14px;
+}
+
+
+/* PRIVATE TRAINING CTA */
+
+.private-training-section {
+    background-color: #17879B;
+    color: #ffffff;
+    text-align: center;
+    padding: 55px 35px;
+    border-radius: 14px;
+    margin-top: 30px;
+}
+
+.private-training-section h2 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.private-training-section p {
+    max-width: 750px;
+    margin: 10px auto;
+    color: #ffffff;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.secondary-booking-button {
+    display: inline-block;
+    margin: 15px 5px 0;
+    padding: 12px 22px;
+    background-color: #ffffff;
+    color: #17879B;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.secondary-booking-button:hover {
+    background-color: #eeeeee;
+}
+
+
+/* ========================================
+   MOBILE BOOKING PAGE
+   ======================================== */
+
+@media (max-width: 800px) {
+
+    .booking-page {
+        width: 100%;
+        padding: 40px 22px 60px;
+    }
+
+    .booking-choice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-choice-card {
+        padding: 28px 24px;
+    }
+
+    .public-course-section > h2 {
+        font-size: 28px;
+    }
+
+    .bookwhen-calendar iframe {
+        min-height: 900px;
+    }
+
+    .private-training-section {
+        padding: 40px 24px;
+    }
+}
+/* MAKE BOOKING TYPE HEADINGS MORE PROMINENT */
+
+.booking-label {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #17879B;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+    padding: 10px 16px;
+    margin-bottom: 14px;
+    border-radius: 6px;
+}
+
+.booking-choice-card h2 {
+    color: #222222;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-top: 8px;
+    margin-bottom: 18px;
+}
+/* ========================================
+   MOBILE NAVIGATION
+   ======================================== */
+
+.site-header {
+    position: relative;
+}
+
+
+/* Hamburger button hidden on desktop */
+
+.menu-toggle {
+    display: none;
+}
+
+
+/* Desktop navigation */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+}
+
+.main-nav a {
+    color: #555555;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+.main-nav a:hover {
+    color: #17879B;
+}
+
+
+/* ========================================
+   MOBILE
+   ======================================== */
+
+@media (max-width: 850px) {
+
+    .site-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+
+        padding: 12px 20px;
+    }
+
+
+    /* Logo */
+
+    .logo-container img {
+        height: 80px;
+        width: auto;
+    }
+
+
+    /* Hamburger */
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        width: 48px;
+        height: 48px;
+
+        margin: 0;
+        padding: 0;
+
+        background: transparent;
+        border: none;
+
+        cursor: pointer;
+    }
+
+
+    .menu-toggle span {
+        display: block;
+
+        width: 27px;
+        height: 3px;
+
+        margin: 3px 0;
+
+        background-color: #17879B;
+
+        border-radius: 2px;
+
+        transition:
+            transform 0.2s ease,
+            opacity 0.2s ease;
+    }
+
+
+    /* Hide navigation initially */
+
+    .main-nav {
+        display: none;
+
+        width: 100%;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        margin-top: 12px;
+
+        background-color: #ffffff;
+
+        border-top: 1px solid #eeeeee;
+    }
+
+
+    /* Open navigation */
+
+    .main-nav.nav-open {
+        display: flex;
+    }
+
+
+    /* Mobile links */
+
+    .main-nav a {
+        display: block;
+
+        margin: 0;
+
+        padding: 15px 10px;
+
+        color: #333333;
+
+        text-align: center;
+
+        border-bottom: 1px solid #eeeeee;
+    }
+
+
+    .main-nav a:hover {
+        background-color: #f5f9fa;
+        color: #17879B;
+    }
+
+
+    /* Hamburger turns into X */
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+}
